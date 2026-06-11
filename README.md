@@ -1,2 +1,42 @@
-# Responsive-landing-page-
-Developed a responsive landing page with an interactive fixed navigation menu using HTML, CSS, and JavaScript. The navigation menu changes its style when the page is scrolled and provides hover effects on menu items for enhanced user experience.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="logo">My Website</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sections -->
+    <section id="home">
+        <h1>Welcome to My Landing Page</h1>
+    </section>
+
+    <section id="about">
+        <h1>About Us</h1>
+    </section>
+
+    <section id="services">
+        <h1>Our Services</h1>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Us</h1>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
